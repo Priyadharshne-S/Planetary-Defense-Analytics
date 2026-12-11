@@ -692,12 +692,12 @@ Machine Learning Tasks: Binary Classification and Regression
 ![Dashboard Overview](screenshots/Dashboard.png)
 
 ### 2. PHA Classification
-![PHA Classification](screenshots/PHA_classification.png)
+![PHA Classification](screenshots/PHAclassification.png)
 
 ### 3. Diameter Regression
-![Diameter Regression](screenshots/Diameter_Prediction.png)
+![Diameter Regression](screenshots/DiameterPrediction.png)
 
 ### 4. Data Analysis
-![Data Analysis](screenshots/Model Information.png)
+![Data Analysis](screenshots/ModelInformation.png)
 
 
