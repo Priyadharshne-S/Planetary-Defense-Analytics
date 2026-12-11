@@ -575,7 +575,7 @@ def show_status(message, box_type="success"):
 def load_models():
 
     classification_model = joblib.load(
-        "models/best_pha_classification_model.pkl"
+        "models/best_pha_classification_model_compressed.pkl"
     )
 
     regression_model = joblib.load(
