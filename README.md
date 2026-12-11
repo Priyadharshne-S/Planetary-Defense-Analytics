@@ -686,3 +686,16 @@ Domain: Data Science and Machine Learning
 Primary Language: Python
 Application Framework: Streamlit
 Machine Learning Tasks: Binary Classification and Regression
+## 📸 Dashboard Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/dashboard.png)
+
+### 2. PHA Classification
+![PHA Classification](screenshots/PHA_Classification.png)
+
+### 3. Diameter Regression
+![Diameter Regression](screenshots/Diameter_Prediction.png)
+
+### 4. Data Analysis
+![Data Analysis](screenshots/Model Information.png)
